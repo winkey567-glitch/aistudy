@@ -1,0 +1,63 @@
+{
+  "search_engines": {
+    "duckduckgo": {
+      "enabled": true,
+      "url": "https://api.duckduckgo.com/",
+      "format": "json",
+      "rate_limit": "无限制",
+      "pros": ["完全免费", "无需API密钥", "简单快速"],
+      "cons": ["结果相对简单", "不适合复杂搜索"]
+    },
+    "searxng": {
+      "enabled": true,
+      "instances": [
+        "https://searx.be",
+        "https://search.disroot.org",
+        "https://searx.nixnet.services",
+        "https://searx.tiekoetter.com"
+      ],
+      "primary_instance": "https://searx.be",
+      "rate_limit": "每分钟10次请求",
+      "pros": ["完全免费", "聚合多个搜索引擎", "保护隐私", "结果丰富"],
+      "cons": ["实例可能不稳定", "响应速度依赖实例"]
+    },
+    "wikipedia": {
+      "enabled": true,
+      "url": "https://en.wikipedia.org/w/api.php",
+      "rate_limit": "每秒2次请求",
+      "pros": ["完全免费", "权威内容", "适合技术文档"],
+      "cons": ["主要适合百科内容", "不实时"]
+    }
+  },
+  "search_categories": {
+    "openclaw_skills": {
+      "keywords": ["OpenClaw skill", "clawhub", "agent skill", "监控技能", "服务器监控"],
+      "preferred_engine": "searxng",
+      "fallback_engine": "duckduckgo"
+    },
+    "monitoring_tools": {
+      "keywords": ["服务器监控", "系统监控", "日志分析", "安全监控", "报警系统"],
+      "preferred_engine": "searxng",
+      "fallback_engine": "duckduckgo"
+    },
+    "technical_docs": {
+      "keywords": ["技术文档", "API文档", "使用指南", "教程"],
+      "preferred_engine": "wikipedia",
+      "fallback_engine": "searxng"
+    }
+  },
+  "settings": {
+    "timeout_seconds": 10,
+    "max_results_per_engine": 10,
+    "cache_duration_minutes": 60,
+    "user_agent": "Mozilla/5.0 (compatible; OpenClaw-Skill-Search/1.0)",
+    "retry_attempts": 2,
+    "retry_delay_seconds": 1
+  },
+  "skill_search_patterns": {
+    "github_repos": "site:github.com OpenClaw skill",
+    "documentation": "OpenClaw 文档 site:docs.openclaw.ai",
+    "community": "OpenClaw Discord community",
+    "blog_posts": "OpenClaw 博客 教程"
+  }
+}

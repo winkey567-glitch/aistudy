@@ -1,0 +1,25 @@
+{
+  "cpu_threshold": 80,
+  "memory_threshold": 85,
+  "disk_threshold": 90,
+  "login_attempts_threshold": 5,
+  "transaction_failure_threshold": 5,
+  "network_packet_loss_threshold": 50,
+  "alert_channels": {
+    "qqbot": "DE4036BA7F58589DD7140F437D3159A5",
+    "email": null,
+    "webhook": null
+  },
+  "check_intervals": {
+    "system_health": 300,
+    "transaction_logs": 60,
+    "security_logs": 30,
+    "daily_report": 86400
+  },
+  "server_info": {
+    "hostname": "ecs-vex57xuym2re9l1",
+    "location": "上海",
+    "purpose": "交易服务器监控",
+    "monitor_since": "2026-03-19"
+  }
+}
